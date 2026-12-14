@@ -48,6 +48,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Later](https://later.com/)** | Visual-first social media planner especially strong for Instagram, TikTok, and other image/video-centric platforms. | $18.75/mo | 14-day trial | ~$5.0M |
 | **[Publer](https://publer.com/)** | Feature-rich scheduler supporting many platforms with AI assistance, bulk uploading, and competitive free/paid tiers. | $4/mo | 3 social accounts, 10 posts/account, 24h history | ~$2.4M |
 | **[Planable](https://planable.io/)** | Collaboration-focused content calendar for teams that need visual planning, comments, and approval workflows before publishing. | $39/workspace/mo | 50 total posts (one-time cap) | ~$1.6M |
+| **[PulsePost](https://nindzia.com/)** | Hosted scheduler for 19 networks with a visual calendar, media library, analytics, public API, webhooks and a hosted MCP server so your own AI assistant can draft and schedule posts. | $9/mo | 14-day free trial (no free plan) | Early-stage (solo operator) |
 | **[Loomly](https://www.loomly.com/)** | Content calendar and collaboration platform designed for teams that need structured post approval and multi-channel planning. | $49/mo | 3 social accounts, 1 user | ~$0.65M |
 
 ---
